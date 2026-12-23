@@ -1,0 +1,8 @@
+{
+  "name": "ASSIE Office Org Chart",
+  "description": "［ assie, Productions - Fukuoka . ］Office Org Chart。組織図・業務自動化・動画制作・権限管理をまとめたアプリです。PWA対応で、iPhone（Safari）・Android（Chrome）のホーム画面に追加してアプリのように利用できます。QRコードからアクセスできます。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
